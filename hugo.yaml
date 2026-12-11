@@ -24,12 +24,12 @@ params:
   hideFooter: false
   profileMode:
     enabled: true
-    imageUrl: "/avatar.png"
+    imageUrl: "avatar.png"
     imageWidth: 150
     imageHeight: 150
     imageTitle: "Maxxine"
     title: "Maxxine"
-    subtitle: "Cybersecurity enthusiast interested in system security, ethical hacking and bug bounty. I build with C, C++ and Python, and I'm always learning and exploring vulnerabilities. I'm learning offensive security and documenting it as I go. This site holds my writeups from vulnerable machines and CTF labs (VulnyX, so far), covering enumeration, exploitation and privilege escalation."
+    subtitle: "Cybersecurity enthusiast interested in system security and ethical hacking. I'm always learning and exploring vulnerabilities. I'm learning offensive security and documenting it as I go. This site holds my writeups from vulnerable machines and CTF labs across VulnyX, Hack The Box, TryHackMe, VulnHub and picoCTF, covering enumeration, exploitation and privilege escalation."
     buttons:
       - name: "Blog Posts"
         url: /posts/
