@@ -1,0 +1,62 @@
+baseURL: "https://example.org/"
+languageCode: en-us
+title: "Maxxine"
+theme: PaperMod
+pagination:
+  pagerSize: 10
+enableRobotsTXT: true
+enableEmoji: true
+disableKinds: [taxonomy, term]
+
+outputs:
+  home: [HTML, RSS, JSON]
+
+params:
+  env: production
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  hideFooter: false
+  profileMode:
+    enabled: true
+    imageUrl: "/avatar.png"
+    imageWidth: 150
+    imageHeight: 150
+    imageTitle: "Maxxine"
+    title: "Maxxine"
+    subtitle: "Cybersecurity enthusiast interested in system security, ethical hacking and bug bounty. I build with C, C++ and Python, and I'm always learning and exploring vulnerabilities. I'm learning offensive security and documenting it as I go. This site holds my writeups from vulnerable machines and CTF labs (VulnyX, so far), covering enumeration, exploitation and privilege escalation."
+    buttons:
+      - name: "Blog Posts"
+        url: /posts/
+      - name: GitHub
+        url: "https://github.com/maxxine1"
+  socialIcons:
+    - name: github
+      url: "https://github.com/maxxine1"
+    - name: email
+      url: "mailto:maxxine@duck.com"
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - {identifier: posts, name: Posts, url: /posts/, weight: 10}
+    - {identifier: search, name: Search, url: /search/, weight: 20}
+    - {identifier: archives, name: Archive, url: /archives/, weight: 40}
+
+markup:
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: false
