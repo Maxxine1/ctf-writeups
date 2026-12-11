@@ -79,3 +79,4 @@ Most site-wide settings live in `hugo.yaml` under `params`:
 ## Updating the theme
 
 PaperMod is vendored under `themes/PaperMod`. To update it, replace that folder with a newer release that's compatible with your installed Hugo version (check `themes/PaperMod/theme.toml` for the `min_version` it requires).
+# ctf-writeups
