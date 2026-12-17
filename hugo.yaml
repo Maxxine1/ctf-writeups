@@ -28,7 +28,7 @@ params:
     imageWidth: 150
     imageHeight: 150
     imageTitle: "Maxxine"
-    title: "Maxxine"
+    title: "Maxxine Hacks Stuffs"
     subtitle: "Cybersecurity enthusiast interested in system security and ethical hacking. I'm always learning and exploring vulnerabilities. I'm learning offensive security and documenting it as I go. This site holds my writeups from vulnerable machines and CTF labs across VulnyX, Hack The Box, TryHackMe, VulnHub and picoCTF, covering enumeration, exploitation and privilege escalation."
     buttons:
       - name: "Blog Posts"
