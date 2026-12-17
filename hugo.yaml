@@ -37,7 +37,7 @@ params:
         url: "https://maxxine1.github.io/ctf-writeups/posts/"
   socialIcons:
     - name: github
-      url: "https://github.com/maxxine1"
+      url: "https://github.com/Maxxine1/"
     - name: email
       url: "mailto:maxxine@duck.com"
   fuseOpts:
