@@ -31,10 +31,10 @@ params:
     title: "Maxxine Hacks Stuffs"
     subtitle: "Cybersecurity enthusiast interested in system security and ethical hacking. I'm always learning and exploring vulnerabilities. I'm learning offensive security and documenting it as I go. This site holds my writeups from vulnerable machines and CTF labs across VulnyX, Hack The Box, TryHackMe, VulnHub and picoCTF, covering enumeration, exploitation and privilege escalation."
     buttons:
-      - name: "Blog Posts"
+      - name: "Posts"
         url: /posts/
       - name: GitHub
-        url: "https://github.com/maxxine1"
+        url: "https://maxxine1.github.io/ctf-writeups/posts/"
   socialIcons:
     - name: github
       url: "https://github.com/maxxine1"
